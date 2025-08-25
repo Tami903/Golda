@@ -1,0 +1,152 @@
+#contact {
+    max-width: 100%;
+}
+
+
+form {
+    text-align: center;
+}
+
+/*מה שיש בתוך המסגרת*/
+fieldset {
+    background-color: rgb(2, 64, 2);
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: rgb(240, 233, 189);
+    text-align: center;
+}
+
+#epos {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+}
+
+#send {
+    width: 100px;
+}
+
+legend {
+    text-shadow: 2px 2px 5px black;
+
+}
+
+@media(max-width: 750px) {
+    nav a {
+        max-width: 65%;
+        display: inline-block;
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        color: rgb(12, 11, 12);
+        margin-right: 10%;
+
+    }
+
+    a:link {
+        background-color: goldenrod;
+    }
+
+    a:hover {
+        background-color: gold;
+    }
+
+    .active {
+        background-color: antiquewhite;
+        color: black;
+    }
+
+    #contact {
+        max-width: 100%;
+    }
+
+    form {
+        text-align: center;
+    }
+    
+    fieldset {
+        background-color: rgb(2, 64, 2);
+        font-weight: bold;
+        font-size:1rem;
+        color: rgb(240, 233, 189);
+        text-align: center;
+    }
+    #res{
+        width: 80%;
+    }
+
+    #epos {
+        width: 70px;
+        height: 70px;
+        position: absolute;
+        margin-right: 50%;
+    }
+
+    #send {
+        width: 70px;
+        text-align: center;
+    }
+
+
+
+    .animaztia {
+        display: none;
+    }
+
+}
+
+@media (min-width: 751px) and (max-width: 1250px) {
+    nav a {
+        max-width: 65%;
+        display: inline-block;
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        color: rgb(12, 11, 12);
+        margin-right: 10%;
+    }
+
+    a:link {
+        background-color: goldenrod;
+    }
+
+    a:hover {
+        background-color: gold;
+    }
+
+    .active {
+        background-color: antiquewhite;
+        color: black;
+    }
+
+    #contact {
+        max-width: 100%;
+    }
+
+    form {
+        text-align: center;
+    }
+
+    fieldset {
+        background-color: rgb(2, 64, 2);
+        font-weight: bold;
+        font-size: 1.3rem;
+        color: rgb(240, 233, 189);
+        text-align: center;
+    }
+
+    #epos {
+        width: 90px;
+        height: 90px;
+        position: absolute;
+
+    }
+
+    #send {
+        width: 90px;
+    }
+
+    .animaztia {
+        display: none;
+    }
+}
